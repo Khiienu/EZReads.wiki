@@ -8,6 +8,7 @@
 * Genre
 * System originally released on
 * Reviews for the game
+* Button to add to a Game Shelf for currently logged in user (hidden if no user logged in)
 * BONUS: average rating based on reviews
 * BONUS: Multiple genre and system tags for each game
 
