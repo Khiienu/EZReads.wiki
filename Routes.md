@@ -1,6 +1,5 @@
 # `/home`
 * `GET /home`
-* `POST /home`
 
 Will show the home/splash page(before user login/signup)
 ***
@@ -25,7 +24,6 @@ These routes will show the user the game and reviews based on the game the user 
 
 ***
 # `/profile/:id`
-
 
 * /profile/id
 * /profile/id/bookshelves
