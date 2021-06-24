@@ -1,39 +1,43 @@
 # `/home`
-* `GET /home`
+* `GET /home` Loads the home screen with selection of all games available.
 
-Will show the home/splash page(before user login/signup)
 ***
 
 # `/login`
-* `GET /login`
-* `POST /login`
 
-Will show the login page.
+* `GET /login` will show the user the login page
+* `POST /login` will perform the login validation 
+
 ***
 # `/signup`
-* `GET /signup`
-* `POST /signup`
-
-Will show the signup page. redirects to the `/profile/id` page 
+* `GET /signup` will show the user the signup page
+* `POST /signup` will allow the user to signup 
 ***
 # `/game/:id`
-* ` GET /game/:id`
-* ` POST /game/:id`
-
-These routes will show the user the game and reviews based on the game the user clicks on, based on id.
-
+* ` GET /game/:id` will show the individual game once clicked on.
+* ` POST /game/:id` will allow the user to post their reviews/rate 
 ***
 # `/profile/:id`
 
-* /profile/id
-* /profile/id/bookshelves
-* /profile/id/bookshelves/want_play
-* /profile/id/bookshelves/have_played
-* /profile/id/bookshelves/currently_playing
+* `GET /profile/id` Should display three gameshelves(Want to play/ Have played/ Currently Playing), with three to five games shown at random. 
+* `POST /profile/:id/` Allows the user to click one of the three game shelves to redirect them to the individual shelves 
 
-* /genre
-* /genre/genreid
 
-* /systems
-* /systems/systemid
+* `GET/POST /profile/:id/want_play`
+* `GET/POST /profile/:id/have_played`
+* `GET/POST /profile/:id/currently_playing`
+1. These routes will show the individual game shelves 
+
+***
+# `/system/:id`
+* ` GET /system/:id` shows all games according to system.
+
+***
+
+# `/genre/:id`
+* `GET /genre/:id` shows all games according to genre.
+
+
+
+
 
