@@ -1,1 +1,1 @@
-This will be the database Schema 
+![](https://i.imgur.com/lUbF4tX.jpg)
