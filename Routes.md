@@ -19,14 +19,15 @@
 ***
 # `/profile/:id`
 
-* `GET /profile/id` Should display three gameshelves(Want to play/ Have played/ Currently Playing), with three to five games shown at random. 
+* `GET /profile/:id` Should display three gameshelves(Want to play/ Have played/ Currently Playing), with three to five games shown at random. 
 * `POST /profile/:id/` Allows the user to click one of the three game shelves to redirect them to the individual shelves 
 
 
 * `GET/POST /profile/:id/want_play`
 * `GET/POST /profile/:id/have_played`
 * `GET/POST /profile/:id/currently_playing`
-1. These routes will show the individual game shelves 
+1. The GET routes will display all the games on this shelf
+2. The POST routes will add a game to the shelf
 
 ***
 # `/system/:id`
