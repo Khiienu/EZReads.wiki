@@ -1,3 +1,7 @@
+# Home Page
+* Displays a random selection of games or bookshelves on load
+* Login/out button, navbar, etc
+
 # Games
 * Description
 * Cover picture
