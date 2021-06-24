@@ -8,6 +8,7 @@
 * BONUS: Multiple genre and system tags for each game
 
 # Users
+* Users can log in / out
 * Game Shelves belonging to the user
 * All reviews written by the user
 * BONUS: "Compatibility Rating" percentage between users as an inverse relation of the deltas in their review scores on games they own
