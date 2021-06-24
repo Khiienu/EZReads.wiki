@@ -1,5 +1,5 @@
 # Home Page
-* Displays a random selection of games or bookshelves on load
+* Displays a random selection of games and/or bookshelves on load
 * Login/out button, navbar, etc
 
 # Games
@@ -30,4 +30,10 @@
 # Genres
 * List of games by selected genre
 * Click-through to individual game pages
+* BONUS: Filter by system
+
+# Systems
+* List of games by selected genre
+* Click-through to individual game pages
+* BONUS: Filter by genre
 
