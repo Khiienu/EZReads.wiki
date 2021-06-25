@@ -20,3 +20,15 @@
 * On the System page:
   * I should be able to view the system’s name and description as well as a list of games for that system underneath.
   * Each game should have a picture as well as their name.
+
+# Games
+* As an unregistered and unauthorized user, I want to be able to browse each of the game pages and view the contents of the page.
+* On the page I should be able to see:
+  * The cover picture
+  * The main genre
+  * The system(s) the game originally released on.
+  * All reviews for the game.
+* As an authorized user I should be able to:
+  * Add a review for the game
+  * Use the button to add to my game shelves and decide which one I would prefer.
+
