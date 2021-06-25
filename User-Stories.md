@@ -1,3 +1,16 @@
+# User
+* As a user I want to be able to navigate to the login or signup page from the home page.
+* As an unauthorized user I want to be able to:
+  * Sign up for an account using an email, username, and password.
+  * After signing up I should be redirected to my home user page.
+* As an authorized user I want to be able to:
+  * Login to my account
+  * After logging in I should be redirected to my home user page.
+* On my home user page, I should see:
+  * A profile icon
+  * A list of my game shelves
+  * A collection of my reviews for different games
+
 # Game Shelves
 * As a logged in user, I want to be able to create lists of games that either:
   * I have played, 
@@ -31,18 +44,3 @@
 * As an authorized user I should be able to:
   * Add a review for the game
   * Use the button to add to my game shelves and decide which one I would prefer.
-
-# User
-* As a user I want to be able to navigate to the login or signup page from the home page.
-* As an unauthorized user I want to be able to:
-  * Sign up for an account using an email, username, and password.
-  * After signing up I should be redirected to my home user page.
-* As an authorized user I want to be able to:
-  * Login to my account
-  * After logging in I should be redirected to my home user page.
-* On my home user page, I should see:
-  * A profile icon
-  * A list of my game shelves
-  * A collection of my reviews for different games
-
-
