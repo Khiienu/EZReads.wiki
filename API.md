@@ -4,6 +4,6 @@ Our app will use the following API routes to update the page to allow the user t
 
 ## Review Routes 
 * A logged in user can write/save/delete/update a review. 
-  * `POST /api/review/:id`
-  * `DELETE /api/review/:id`
-  * `PUT /api/review/:id`
+  * `POST /api/reviews/:id`
+  * `DELETE /api/reviews/:id`
+  * `PUT /api/reviews/:id`
