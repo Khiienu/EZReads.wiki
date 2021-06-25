@@ -1,2 +1,9 @@
 Game Shelves
 As a logged in user, I want to be able to create lists of games that I have played, want to play, or am currently playing. Each list will be its own shelf that can be called on to view the collection of games that I have created.
+
+Genres
+As an unregistered and unauthorized user, I want to be able to browse the list of games available on the site. I want to be able to search through the games list by genre and view each of the game pages.
+	On the game page: 
+		I should be able to view the game cover, description, and any reviews made on the game. 
+		As an unauthorized user I can only view the contents of the game page and not make edits or reviews.
+		As an authorized user I can make edits to any reviews I have made and post new reviews.
