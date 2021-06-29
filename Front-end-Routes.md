@@ -30,13 +30,9 @@
 2. The POST routes will add a game to the shelf
 
 ***
-# `/system/:id`
-* ` GET /system/:id` shows all games according to system.
-
-***
-
-# `/genre/:id`
-* `GET /genre/:id` shows all games according to genre.
+# `/search`
+* ` GET /search` is passed two parameters (system and genre), both of which accept null
+*  Displays all games, filtered by each parameter passed
 
 
 
